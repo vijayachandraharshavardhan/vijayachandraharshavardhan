@@ -1,100 +1,126 @@
-<!-- Profile README for GitHub -->
+<!-- GitHub Profile README for Vijaya Chandra Harsha Vardhan Battu -->
 
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=F75C7E&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+BATTU+HARSHA+VARDHAN;B.Tech+CSE+(AI+%26+ML)+Student;Aspiring+Software+Developer;AI+Engineer+%7C+Full+Stack+Enthusiast" alt="Typing SVG" />
-</h1>  
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=00C2CB&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Vijaya+Chandra+Harsha+Vardhan+Battu;AI+%26+ML+Engineer+in+Progress;Aspiring+Software+Developer;Full+Stack+%7C+Cloud+%7C+ML+Enthusiast" alt="Typing SVG" />
+</h1>
 
 ---
 
-## 🎯 Career Objective  
-Motivated *Computer Science Engineering student specializing in Artificial Intelligence and Machine Learning, with strong analytical skills and hands-on experience in **data-driven problem solving*.  
-Seeking an *internship or entry-level role* to leverage my knowledge of AI/ML algorithms, programming, and data modeling to drive innovation and contribute effectively to cutting-edge projects.  
+## 👤 Personal Information  
+
+📍 **Name:** Vijaya Chandra Harsha Vardhan Battu  
+📞 **Phone:** +91 9515733794  
+✉️ **Email:** [vijayachandraharshavardhan@gmail.com](mailto:vijayachandraharshavardhan@gmail.com)  
+🔗 **LinkedIn:** [linkedin.com/in/vijayachandraharshavardhan](https://linkedin.com/in/vijayachandraharshavardhan)  
+💻 **GitHub:** [github.com/vijayachandraharshavardhan](https://github.com/vijayachandraharshavardhan)
 
 ---
 
-## 🔧 Technical Skills  
+## 🎯 Objective  
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,js,cpp,react,nodejs,express,mongodb,mysql,html,css,git,github,tensorflow,pytorch" />
-</p>  
+Enthusiastic and motivated **Computer Science student** with a strong foundation in **Artificial Intelligence, Machine Learning, and Software Development**.  
+Seeking opportunities to apply technical skills in a dynamic organization.  
+Passionate about **problem-solving, cloud technologies**, and contributing to innovative projects while continuously enhancing professional expertise.
 
 ---
 
 ## 🎓 Education  
-🎓 *B.Tech – CSE (AI & ML)* | Aditya University (2022 – Present) |   
-🎓 *Intermediate (MPC)* | Sri Chaitanya Junior College (2021 – 2022) | 
-🎓 *SSC* | Ravindra Bharathi School (2019 – 2020) | 
+
+🎓 **B.Tech in Artificial Intelligence & Machine Learning**  
+*Aditya Engineering College, Surampalem (2022 – 2026)*  
+CGPA: **7.37**
+
+🎓 **Intermediate (MPC Stream)**  
+*Apswries Junior College, LB-Cherla, Narsapuram (2020 – 2022)*  
+Percentage: **68.7%**
+
+🎓 **SSC (10th Class)**  
+*Deepti E.M High School, Vemuluru, Kovvur (2019 – 2020)*  
+Percentage: **100%**
 
 ---
 
-## 📌 Projects  
+## 💻 Technical Skills  
 
-### 🤖 Artificial Intelligence & Machine Learning  
-- 😀 *Face Emotion Recognition* – Python + OpenCV + TensorFlow  
-- 😷 *Face Mask Detection* – OpenCV + MobileNetV2 + Keras  
-- 📊 *AI-Based Resume Analyzer (Japanese Format)* – NLP + ML  
-- 🏠 *Real-Time Property Value Prediction* – Scikit-learn + Pandas  
-
-### 🖥 Computer Vision  
-- 📹 *Lane Detection System* – Python + OpenCV  
-- 🚗 *Automotive Dashboard Simulator* – Python-based  
-
-### 🌐 Web & App Development  
-- 📲 *Smart Faculty Availability Tracker App* – Full-stack + Notifications  
-- 💬 *Real-Time Chat App (Serverless WhatsApp Clone)* – AWS Lambda + DynamoDB  
-- 🏭 *Factory Machine Downtime Logger* – C + Dashboard  
-- 📦 *Mini Warehouse Management System* – Java + Spring Boot + MySQL  
+**Programming Languages:** Python, Java, C  
+**Web Technologies:** HTML, CSS  
+**Databases:** MySQL  
+**Web Frameworks:** Django, Flask  
+**Cloud Platforms:** Google Cloud Platform (GCP), Amazon Web Services (AWS)  
+**AI & ML:** Machine Learning Models, Data Analysis  
+**Other Skills:** Strong Problem-Solving, Data Handling, Version Control (Git/GitHub)
 
 ---
 
-## 💼 Internship Experience  
-- *AI/ML Intern – SmartBridge (Online)* (May 2024 – Jun 2024)  
-  - Developed ML models with Python, TensorFlow, and Keras.  
+## 🚀 Projects  
 
-- *Intern – Project Expo, Aditya University* (Jan 2025 – Mar 2025)  
-  - Built Smart Faculty Tracker using location APIs.  
-  - Worked in a team to design and present at university expo.  
-
----
-
-
-## 🤝 Soft Skills  
-✨ Teamwork & Collaboration  
-✨ Problem Solving  
-✨ Communication  
-✨ Time Management  
+### 1️⃣ Smart Transport & Portal Management System  
+**Environment:** GCP, Flask, HTML, CSS, MySQL  
+- Built a web-based system for **college transport tracking** and **portal access**.  
+- Integrated **Google Maps API** for real-time driver tracking and **role-based authentication**.  
+- Improved accessibility, navigation, and operational efficiency.
 
 ---
 
-## 📊 GitHub Stats & Animations  
+### 2️⃣ AI Assistant for Students  
+**Environment:** Python, OpenAI, Flask, GCP, HTML, CSS  
+- Developed a **cloud-based chatbot** leveraging OpenAI’s language model.  
+- Designed an interactive web interface for **real-time conversational capabilities**.  
+- Implemented scalable deployment on **Google Cloud Platform** for enhanced performance.
+
+---
+
+### 3️⃣ T20 Cricket Score Predictor  
+**Environment:** Python, Flask, NumPy, Pandas, Scikit-learn  
+- Built a **machine learning model** to predict **T20 cricket scores**.  
+- Trained on historical match and ball-by-ball data.  
+- Applied regression techniques for accurate score estimation.
+
+---
+
+### 4️⃣ AI in Autonomous Vehicles  
+**Environment:** Python, Flask, Jupyter Notebook  
+- Simulated **AI-driven vehicle navigation** for optimal route finding.  
+- Applied graph algorithms to find the **shortest path** dynamically.  
+- Demonstrated how AI can guide autonomous systems effectively.
+
+---
+
+## ☁️ Areas of Interest  
+- Artificial Intelligence & Machine Learning  
+- Cloud Computing (AWS, GCP)  
+- Web Development (Full Stack)  
+- Computer Vision & Data Analytics  
+
+---
+
+## ⚙️ Tools & Technologies  
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MosaSivaMani&show_icons=true&theme=radical&count_private=true" height="180" />  
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MosaSivaMani&layout=compact&theme=radical" height="180" />
-</p>  
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=MosaSivaMani&theme=radical&hide_border=true" height="180" />  
-</p>  
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=MosaSivaMani&theme=radical&row=1&column=6" />
-</p>  
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MosaSivaMani&theme=radical" alt="GitHub Activity Graph" />
-</p>  
+  <img src="https://skillicons.dev/icons?i=python,java,flask,django,html,css,mysql,git,github,aws,gcp,tensorflow,pytorch,vscode" />
+</p>
 
 ---
 
-## 🌐 Connect With Me  
+## 📊 GitHub Stats  
 
 <p align="center">
-  <a href="https://linkedin.com/in/mosasivamani"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:mosasiva6@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://github.com/MosaSivaMani"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" /></a>
-</p>  
+  <img src="https://github-readme-stats.vercel.app/api?username=vijayachandraharshavardhan&show_icons=true&theme=tokyonight&count_private=true" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vijayachandraharshavardhan&layout=compact&theme=tokyonight" height="180" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=vijayachandraharshavardhan&theme=tokyonight&hide_border=true" height="180" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=vijayachandraharshavardhan&theme=tokyonight&row=1&column=6" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vijayachandraharshavardhan&theme=tokyo-night" />
+</p>
 
 ---
 
-⭐ From [Mosa Siva Mani](https://github.com/MosaSivaMani)
+⭐ **From [Vijaya Chandra Harsha Vardhan Battu](https://github.com/vijayachandraharshavardhan)**
