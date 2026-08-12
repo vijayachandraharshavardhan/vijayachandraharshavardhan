@@ -28,7 +28,7 @@ Passionate about **problem-solving, cloud technologies**, and contributing to in
 
 🎓 **B.Tech in Artificial Intelligence & Machine Learning**  
 *Aditya Engineering College, Surampalem (2022 – 2026)*  
-CGPA: **7.37**
+CGPA: **7.46**
 
 🎓 **Intermediate (MPC Stream)**  
 *Apswries Junior College, LB-Cherla, Narsapuram (2020 – 2022)*  
