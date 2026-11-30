@@ -1,126 +1,137 @@
-<!-- GitHub Profile README for Vijaya Chandra Harsha Vardhan Battu -->
+<!-- GitHub Profile README -->
 
-<h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=00C2CB&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Vijaya+Chandra+Harsha+Vardhan+Battu;AI+%26+ML+Engineer+in+Progress;Aspiring+Software+Developer;Full+Stack+%7C+Cloud+%7C+ML+Enthusiast" alt="Typing SVG" />
-</h1>
-
----
-
-## 👤 Personal Information  
-
-📍 **Name:** Vijaya Chandra Harsha Vardhan Battu  
-📞 **Phone:** +91 9515733794  
-✉️ **Email:** [vijayachandraharshavardhan@gmail.com](mailto:vijayachandraharshavardhan@gmail.com)  
-🔗 **LinkedIn:** [linkedin.com/in/vijayachandraharshavardhan](https://linkedin.com/in/vijayachandraharshavardhan)  
-💻 **GitHub:** [github.com/vijayachandraharshavardhan](https://github.com/vijayachandraharshavardhan)
-
----
-
-## 🎯 Objective  
-
-Enthusiastic and motivated **Computer Science student** with a strong foundation in **Artificial Intelligence, Machine Learning, and Software Development**.  
-Seeking opportunities to apply technical skills in a dynamic organization.  
-Passionate about **problem-solving, cloud technologies**, and contributing to innovative projects while continuously enhancing professional expertise.
-
----
-
-## 🎓 Education  
-
-🎓 **B.Tech in Artificial Intelligence & Machine Learning**  
-*Aditya Engineering College, Surampalem (2022 – 2026)*  
-CGPA: **7.46**
-
-🎓 **Intermediate (MPC Stream)**  
-*Apswries Junior College, LB-Cherla, Narsapuram (2020 – 2022)*  
-Percentage: **68.7%**
-
-🎓 **SSC (10th Class)**  
-*Deepti E.M High School, Vemuluru, Kovvur (2019 – 2020)*  
-Percentage: **100%**
-
----
-
-## 💻 Technical Skills  
-
-**Programming Languages:** Python, Java, C  
-**Web Technologies:** HTML, CSS  
-**Databases:** MySQL  
-**Web Frameworks:** Django, Flask  
-**Cloud Platforms:** Google Cloud Platform (GCP), Amazon Web Services (AWS)  
-**AI & ML:** Machine Learning Models, Data Analysis  
-**Other Skills:** Strong Problem-Solving, Data Handling, Version Control (Git/GitHub)
-
----
-
-## 🚀 Projects  
-
-### 1️⃣ Smart Transport & Portal Management System  
-**Environment:** GCP, Flask, HTML, CSS, MySQL  
-- Built a web-based system for **college transport tracking** and **portal access**.  
-- Integrated **Google Maps API** for real-time driver tracking and **role-based authentication**.  
-- Improved accessibility, navigation, and operational efficiency.
-
----
-
-### 2️⃣ AI Assistant for Students  
-**Environment:** Python, OpenAI, Flask, GCP, HTML, CSS  
-- Developed a **cloud-based chatbot** leveraging OpenAI’s language model.  
-- Designed an interactive web interface for **real-time conversational capabilities**.  
-- Implemented scalable deployment on **Google Cloud Platform** for enhanced performance.
-
----
-
-### 3️⃣ T20 Cricket Score Predictor  
-**Environment:** Python, Flask, NumPy, Pandas, Scikit-learn  
-- Built a **machine learning model** to predict **T20 cricket scores**.  
-- Trained on historical match and ball-by-ball data.  
-- Applied regression techniques for accurate score estimation.
-
----
-
-### 4️⃣ AI in Autonomous Vehicles  
-**Environment:** Python, Flask, Jupyter Notebook  
-- Simulated **AI-driven vehicle navigation** for optimal route finding.  
-- Applied graph algorithms to find the **shortest path** dynamically.  
-- Demonstrated how AI can guide autonomous systems effectively.
-
----
-
-## ☁️ Areas of Interest  
-- Artificial Intelligence & Machine Learning  
-- Cloud Computing (AWS, GCP)  
-- Web Development (Full Stack)  
-- Computer Vision & Data Analytics  
-
----
-
-## ⚙️ Tools & Technologies  
+<h1 align="center">Vijaya Chandra Harsha Vardhan Battu</h1>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,flask,django,html,css,mysql,git,github,aws,gcp,tensorflow,pytorch,vscode" />
+  <strong>Computer Science Graduate | AI/ML & Full-Stack Development</strong>
+</p>
+
+<p align="center">
+  <a href="mailto:vijayachandraharshavardhan@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://linkedin.com/in/vijayachandraharshavardhan"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/vijayachandraharshavardhan"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
 ---
 
-## 📊 GitHub Stats  
+## About
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vijayachandraharshavardhan&show_icons=true&theme=tokyonight&count_private=true" height="180" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vijayachandraharshavardhan&layout=compact&theme=tokyonight" height="180" />
-</p>
+I am a Computer Science graduate specializing in Artificial Intelligence and Machine Learning, with hands-on experience in Python, web development, data analysis, and cloud technologies.
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=vijayachandraharshavardhan&theme=tokyonight&hide_border=true" height="180" />
-</p>
+My interests include building practical software solutions, developing AI-driven applications, and exploring cloud-based systems. I am seeking opportunities to contribute to impactful projects and grow as a software engineer.
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=vijayachandraharshavardhan&theme=tokyonight&row=1&column=6" />
-</p>
+- 🎓 B.Tech in Artificial Intelligence & Machine Learning
+- ☁️ Experience with AWS and Google Cloud Platform
+- 🌱 Currently developing skills in full-stack development and machine learning
+- 🤝 Open to graduate, internship, and entry-level software opportunities
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vijayachandraharshavardhan&theme=tokyo-night" />
+---
+
+## Technical Skills
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+
+**Web Development**
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+
+**Data & Cloud**
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,java,c,html,css,django,flask,mysql,aws,gcp,git,github,vscode" alt="Technology icons" />
 </p>
 
 ---
 
-⭐ **From [Vijaya Chandra Harsha Vardhan Battu](https://github.com/vijayachandraharshavardhan)**
+## Featured Projects
+
+### Smart Transport & Portal Management System
+
+A web-based transport and portal management platform designed for college operations.
+
+- Implemented role-based authentication and secure portal access
+- Integrated Google Maps API for real-time vehicle tracking
+- Built using Flask, HTML, CSS, MySQL, and Google Cloud Platform
+
+### AI Assistant for Students
+
+A cloud-hosted conversational assistant designed to provide real-time responses to student queries.
+
+- Developed an interactive Flask web interface
+- Integrated an OpenAI language model
+- Deployed the application on Google Cloud Platform
+- Built with Python, Flask, HTML, and CSS
+
+### T20 Cricket Score Predictor
+
+A machine learning application that estimates cricket scores based on match data.
+
+- Processed historical match and ball-by-ball datasets
+- Applied NumPy, Pandas, and Scikit-learn for feature engineering and modeling
+- Built a Flask interface for score predictions
+
+### AI in Autonomous Vehicles
+
+A navigation demonstration that applies AI concepts and graph algorithms to identify optimal routes.
+
+- Implemented shortest-path algorithms using Python
+- Created route-planning simulations in Jupyter Notebook
+- Designed a Flask-based demonstration interface
+
+---
+
+## Education
+
+**B.Tech, Artificial Intelligence & Machine Learning**  
+Aditya Engineering College, Surampalem · 2022–2026 · CGPA: 7.46
+
+**Intermediate, MPC**  
+Apswries Junior College, LB-Cherla · 2020–2022 · 68.7%
+
+**Secondary School Certificate**  
+Deepti E.M. High School, Vemuluru · 2019–2020 · 100%
+
+---
+
+## Areas of Interest
+
+- Artificial Intelligence and Machine Learning
+- Cloud Computing
+- Full-Stack Web Development
+- Data Analytics and Computer Vision
+- Software Engineering and Problem Solving
+
+---
+
+## GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=vijayachandraharshavardhan&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="180" alt="GitHub statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vijayachandraharshavardhan&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=vijayachandraharshavardhan&theme=tokyonight&hide_border=true" height="180" alt="GitHub contribution streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vijayachandraharshavardhan&theme=tokyo-night&hide_border=true" alt="GitHub contribution graph" />
+</p>
+
+---
+
+<p align="center">
+  <strong>Open to collaboration and new opportunities.</strong>
+</p>
